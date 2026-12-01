@@ -56,6 +56,8 @@ const fetchMovieDetails = async (
   return results;
 };
 
+export const maxDuration = 60;
+
 export async function POST(req: NextRequest) {
   if (req.method !== "POST") {
     return NextResponse.json(
