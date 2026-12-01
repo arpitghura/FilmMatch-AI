@@ -24,7 +24,7 @@ export default function CookieBanner() {
   // }, [cookieConsent]);
 
   useEffect(()=> {
-    
+    // @ts-ignore
     window.gtag("consent", "update", {
       analytics_storage: 'granted',
     });
